@@ -1,7 +1,6 @@
 #include <iostream>
 #include <string>
 using namespace std;
-
 const int TABLE_SIZE = 10; 
 struct Node {
     string firstName;
