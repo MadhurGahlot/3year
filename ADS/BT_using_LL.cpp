@@ -32,7 +32,6 @@ void inordertraversal(struct node*root){
     else root->right = insertNode(root->right, value);
     return root;
  } 
-
 int main(){
     node* root = nullptr;
     int n, value;
